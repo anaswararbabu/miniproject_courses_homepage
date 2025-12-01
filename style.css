@@ -1,0 +1,17 @@
+.center{
+    text-align: center;
+}
+.course-card{
+    background: #d3c079;
+    padding: 15px;
+    width: 300px;
+    border-radius: 20px;
+}
+#course-container{
+    display: flex;
+    gap:30px;
+    flex-wrap: wrap;
+}
+.bottomSpace{
+    margin-bottom: 20px;
+}
